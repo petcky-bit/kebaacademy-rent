@@ -1,20 +1,19 @@
 {
-  "name": "webapp",
-  "type": "module",
+  "name": "school-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "학교알리미 공시자료로 분석 리포트 PDF 를 만드는 로컬 전용 도구",
+  "main": "dev.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "wrangler pages dev",
-    "deploy": "npm run build && wrangler pages deploy",
-    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+    "start": "node dev.js",
+    "schools": "node build-schools.js",
+    "kess": "node build-kess.js"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "dependencies": {
-    "hono": "^4.9.2"
-  },
-  "devDependencies": {
-    "@hono/vite-build": "^1.2.0",
-    "@hono/vite-dev-server": "^0.18.2",
-    "vite": "^6.3.5",
-    "wrangler": "^4.4.0"
+    "exceljs": "^4.4.0",
+    "iconv-lite": "^0.7.3"
   }
 }
